@@ -1,0 +1,19 @@
+material,stage,country,share_pct,source,year
+Material A,mining,Country X,70,SYNTHETIC - replace with USGS,2025
+Material A,mining,Country Y,20,SYNTHETIC - replace with USGS,2025
+Material A,mining,Other,10,SYNTHETIC - replace with USGS,2025
+Material A,refining,Country X,90,SYNTHETIC - replace with IEA,2025
+Material A,refining,Country Z,5,SYNTHETIC - replace with IEA,2025
+Material A,refining,Other,5,SYNTHETIC - replace with IEA,2025
+Material B,mining,Country Y,40,SYNTHETIC - replace with USGS,2025
+Material B,mining,Country Z,30,SYNTHETIC - replace with USGS,2025
+Material B,mining,Other,30,SYNTHETIC - replace with USGS,2025
+Material B,refining,Country X,60,SYNTHETIC - replace with IEA,2025
+Material B,refining,Country Y,25,SYNTHETIC - replace with IEA,2025
+Material B,refining,Other,15,SYNTHETIC - replace with IEA,2025
+Material C,mining,Country Z,50,SYNTHETIC - replace with USGS,2025
+Material C,mining,Country X,30,SYNTHETIC - replace with USGS,2025
+Material C,mining,Other,20,SYNTHETIC - replace with USGS,2025
+Material C,refining,Country Z,45,SYNTHETIC - replace with IEA,2025
+Material C,refining,Country X,35,SYNTHETIC - replace with IEA,2025
+Material C,refining,Other,20,SYNTHETIC - replace with IEA,2025
