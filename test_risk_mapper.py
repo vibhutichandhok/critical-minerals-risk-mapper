@@ -44,3 +44,18 @@ def test_country_exposure_counts_materials():
     scores = pd.DataFrame({"material": ["A", "B"], "top_country": ["X", "X"],
                            "top_share_pct": [90.0, 60.0]})
     assert country_exposure(scores).loc["X", "materials"] == 2
+  
+
+def test_meta_raises_score_for_import_dependent_hard_to_substitute_material():
+    df = pd.DataFrame({
+        "material": ["A"] * 2 + ["B"] * 2,
+        "stage": ["mining"] * 4,
+        "country": ["X", "Y"] * 2,
+        "share_pct": [70, 30, 70, 30],
+    })
+    meta = pd.DataFrame({"material": ["A", "B"],
+                         "import_reliance_pct": [100, 0],
+                         "substitutability": [5, 1]})
+    scores = score_materials(stage_concentration(df), meta)
+    assert scores.loc[0, "material"] == "A"
+    assert scores.loc[0, "risk_score"] > scores.loc[1, "risk_score"]
