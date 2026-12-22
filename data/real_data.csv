@@ -1,0 +1,35 @@
+material,stage,country,share_pct,source,year
+Rare earths,mining,China,69.4,USGS MCS 2026 (REO),2025
+Rare earths,mining,United States,13.1,USGS MCS 2026 (REO),2025
+Rare earths,mining,Australia,7.4,USGS MCS 2026 (REO),2025
+Rare earths,mining,Myanmar,5.7,USGS MCS 2026 (REO),2025
+Rare earths,mining,Thailand,1.2,USGS MCS 2026 (REO),2025
+Rare earths,mining,India,0.7,USGS MCS 2026 (REO),2025
+Rare earths,mining,Madagascar,0.7,USGS MCS 2026 (REO),2025
+Rare earths,mining,Russia,0.7,USGS MCS 2026 (REO),2025
+Rare earths,mining,Other,1.1,USGS MCS 2026 (REO),2025
+Rare earths,refining,China,85.0,IEA Global Critical Minerals Outlook 2026 (magnet REE separation),2025
+Rare earths,refining,Other,15.0,IEA Global Critical Minerals Outlook 2026 (magnet REE separation),2025
+Lithium,mining,Australia,31.8,USGS MCS 2026,2025
+Lithium,mining,China,21.4,USGS MCS 2026,2025
+Lithium,mining,Chile,19.3,USGS MCS 2026,2025
+Lithium,mining,Zimbabwe,9.7,USGS MCS 2026,2025
+Lithium,mining,Argentina,7.9,USGS MCS 2026,2025
+Lithium,mining,Brazil,4.1,USGS MCS 2026,2025
+Lithium,mining,Mali,3.2,USGS MCS 2026,2025
+Lithium,mining,Canada,1.9,USGS MCS 2026,2025
+Lithium,mining,Other,0.7,USGS MCS 2026,2025
+Lithium,refining,China,70.0,IEA Global Critical Minerals Outlook 2026,2025
+Lithium,refining,Other,30.0,IEA Global Critical Minerals Outlook 2026,2025
+Gallium,refining,China,99.0,USGS MCS 2026 (primary low-purity production),2025
+Gallium,refining,Russia,0.7,USGS MCS 2026 (primary low-purity production),2025
+Gallium,refining,Japan,0.3,USGS MCS 2026 (primary low-purity production),2025
+Tungsten,mining,China,78.8,USGS MCS 2026,2025
+Tungsten,mining,Vietnam,3.5,USGS MCS 2026,2025
+Tungsten,mining,Kazakhstan,2.8,USGS MCS 2026,2025
+Tungsten,mining,North Korea,2.3,USGS MCS 2026,2025
+Tungsten,mining,Russia,2.3,USGS MCS 2026,2025
+Tungsten,mining,Bolivia,2.0,USGS MCS 2026,2025
+Tungsten,mining,Rwanda,1.5,USGS MCS 2026,2025
+Tungsten,mining,Australia,1.2,USGS MCS 2026,2025
+Tungsten,mining,Other,5.6,USGS MCS 2026,2025
